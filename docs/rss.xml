@@ -7,6 +7,18 @@
     <atom:link href="https://hanifsalman11.github.io/tankless-gpm-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Water Heater Reset Button GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-reset-button-gpm-temp-rise-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-reset-button-gpm-temp-rise-calculator.html</guid>
+      <description>Calculate exact hot water GPM flow rate (3.6 GPM summer / 2.4 GPM winter), simultaneous showers (1–1), and utility sizing for Water Heater Reset Button.</description>
+    </item>
+    <item>
+      <title>240A Check Valve GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/tankless-gpm-index/240a-check-valve-gpm-temp-rise-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/tankless-gpm-index/240a-check-valve-gpm-temp-rise-calculator.html</guid>
+      <description>Calculate exact hot water GPM flow rate (7.6 GPM summer / 5.1 GPM winter), simultaneous showers (2–3), and utility sizing for 240A Check Valve.</description>
+    </item>
+    <item>
       <title>240A2 Price GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/tankless-gpm-index/240a2-price-gpm-temp-rise-calculator.html</link>
       <guid>https://hanifsalman11.github.io/tankless-gpm-index/240a2-price-gpm-temp-rise-calculator.html</guid>
@@ -173,18 +185,6 @@
       <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-eco-27-gpm-temp-rise-calculator.html</link>
       <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-eco-27-gpm-temp-rise-calculator.html</guid>
       <description>Calculate exact hot water GPM flow rate (3.6 GPM summer / 2.4 GPM winter), simultaneous showers (1–1), and utility sizing for Water Heater Eco 27.</description>
-    </item>
-    <item>
-      <title>Water Heater 18 Kw GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-18-kw-gpm-temp-rise-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-18-kw-gpm-temp-rise-calculator.html</guid>
-      <description>Calculate exact hot water GPM flow rate (3.6 GPM summer / 2.4 GPM winter), simultaneous showers (1–1), and utility sizing for Water Heater 18 Kw.</description>
-    </item>
-    <item>
-      <title>Water Heater 18 Kw Eco18 GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-18-kw-eco18-gpm-temp-rise-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-18-kw-eco18-gpm-temp-rise-calculator.html</guid>
-      <description>Calculate exact hot water GPM flow rate (3.6 GPM summer / 2.4 GPM winter), simultaneous showers (1–1), and utility sizing for Water Heater 18 Kw Eco18.</description>
     </item>
   </channel>
 </rss>
