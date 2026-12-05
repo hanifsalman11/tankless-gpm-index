@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/tankless-gpm-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Water Heater Not Turning On GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-not-turning-on-gpm-temp-rise-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-not-turning-on-gpm-temp-rise-calculator.html</guid>
+      <description>Calculate exact hot water GPM flow rate by groundwater temperature, simultaneous showers, and gas/breaker sizing for Water Heater Not Turning On.</description>
+    </item>
+    <item>
       <title>Water Heater Reset Button GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-reset-button-gpm-temp-rise-calculator.html</link>
       <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-reset-button-gpm-temp-rise-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/tankless-gpm-index/ecosmart-electric-tankless-gpm-temp-rise-calculator.html</link>
       <guid>https://hanifsalman11.github.io/tankless-gpm-index/ecosmart-electric-tankless-gpm-temp-rise-calculator.html</guid>
       <description>Calculate exact hot water GPM flow rate (3.6 GPM summer / 2.4 GPM winter), simultaneous showers (1–1), and utility sizing for Ecosmart Electric Tankless.</description>
-    </item>
-    <item>
-      <title>Water Heater Eco 27 GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-eco-27-gpm-temp-rise-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/tankless-gpm-index/water-heater-eco-27-gpm-temp-rise-calculator.html</guid>
-      <description>Calculate exact hot water GPM flow rate (3.6 GPM summer / 2.4 GPM winter), simultaneous showers (1–1), and utility sizing for Water Heater Eco 27.</description>
     </item>
   </channel>
 </rss>

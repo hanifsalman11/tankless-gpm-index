@@ -799,5 +799,14 @@
     "power_label": "27 kW Electric",
     "gpm_50": 3.6,
     "date": "2026-12-01"
+  },
+  {
+    "heater_name": "Water Heater Not Turning On",
+    "slug": "water-heater-not-turning-on-gpm-temp-rise-calculator",
+    "title": "Water Heater Not Turning On GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate by groundwater temperature, simultaneous showers, and gas/breaker sizing for Water Heater Not Turning On.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-05"
   }
 ]
