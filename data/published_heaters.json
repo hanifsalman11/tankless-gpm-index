@@ -808,5 +808,32 @@
     "power_label": "199K BTU Gas",
     "gpm_50": 7.6,
     "date": "2026-12-05"
+  },
+  {
+    "heater_name": "Error Code 11",
+    "slug": "error-code-11-gpm-temp-rise-calculator",
+    "title": "Error Code 11 GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate by groundwater temperature, simultaneous showers, and gas/breaker sizing for Error Code 11.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-17"
+  },
+  {
+    "heater_name": "Warranty",
+    "slug": "warranty-gpm-temp-rise-calculator",
+    "title": "Warranty GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate by groundwater temperature, simultaneous showers, and gas/breaker sizing for Warranty.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-17"
+  },
+  {
+    "heater_name": "240A Flow Sensor Location",
+    "slug": "240a-flow-sensor-location-gpm-temp-rise-calculator",
+    "title": "240A Flow Sensor Location GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate by groundwater temperature, simultaneous showers, and gas/breaker sizing for 240A Flow Sensor Location.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-17"
   }
 ]
