@@ -853,5 +853,32 @@
     "power_label": "199K BTU Gas",
     "gpm_50": 7.6,
     "date": "2026-12-27"
+  },
+  {
+    "heater_name": "Water Heater Maintenance",
+    "slug": "water-heater-maintenance-gpm-temp-rise-calculator",
+    "title": "Water Heater Maintenance GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate (7.6 GPM summer / 5.1 GPM winter), simultaneous showers (2–3), and utility sizing for Water Heater Maintenance.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-31"
+  },
+  {
+    "heater_name": "Water Heater Service Near Me",
+    "slug": "water-heater-service-near-me-gpm-temp-rise-calculator",
+    "title": "Water Heater Service Near Me GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate (7.6 GPM summer / 5.1 GPM winter), simultaneous showers (2–3), and utility sizing for Water Heater Service Near Me.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-31"
+  },
+  {
+    "heater_name": "Water Heater Service",
+    "slug": "water-heater-service-gpm-temp-rise-calculator",
+    "title": "Water Heater Service GPM Flow Rate, Temp Rise (ΔT) & Sizing Calculator (2026)",
+    "description": "Calculate exact hot water GPM flow rate (7.6 GPM summer / 5.1 GPM winter), simultaneous showers (2–3), and utility sizing for Water Heater Service.",
+    "power_label": "199K BTU Gas",
+    "gpm_50": 7.6,
+    "date": "2026-12-31"
   }
 ]
